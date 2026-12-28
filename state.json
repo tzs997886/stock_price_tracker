@@ -1,4 +1,60 @@
 {
   "Bursa Malaysia": {},
-  "US market": {}
+  "US market": {
+    "failures": {
+      "NVDA": 0,
+      "INTC": 0,
+      "Netflix": 0,
+      "AMD": 0,
+      "Microsoft": 0,
+      "Micron": 0
+    },
+    "date": "2026-12-28",
+    "open_sent": true,
+    "close_sent": false,
+    "alerts": {
+      "NVDA": {
+        "date": "2026-12-28",
+        "up": 0,
+        "down": 0,
+        "above": false,
+        "below": false
+      },
+      "INTC": {
+        "date": "2026-12-28",
+        "up": 0,
+        "down": 0,
+        "above": false,
+        "below": false
+      },
+      "Netflix": {
+        "date": "2026-12-28",
+        "up": 0,
+        "down": 0,
+        "above": false,
+        "below": false
+      },
+      "AMD": {
+        "date": "2026-12-28",
+        "up": 0,
+        "down": 0,
+        "above": false,
+        "below": false
+      },
+      "Microsoft": {
+        "date": "2026-12-28",
+        "up": 0,
+        "down": 0,
+        "above": false,
+        "below": false
+      },
+      "Micron": {
+        "date": "2026-12-28",
+        "up": 0,
+        "down": 0,
+        "above": false,
+        "below": false
+      }
+    }
+  }
 }
