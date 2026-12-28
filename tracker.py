@@ -33,7 +33,8 @@ MARKETS = {
     "US market": {
         "timezone": "America/New_York", "currency": "US$",
         "open_summary": "09:35", "close": "16:00", "close_summary": "16:20",
-        "stocks": {"NVDA": "NVDA", "INTC": "INTC"},
+        "stocks": {"NVDA": "NVDA", "INTC": "INTC", "Netflix": "NFLX",
+                   "AMD": "AMD", "Microsoft": "MSFT", "Micron": "MU"},
     },
 }
 
