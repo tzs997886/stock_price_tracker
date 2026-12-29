@@ -9,6 +9,12 @@ on:
 
 permissions:
   contents: write # lets the job save state.json, so alerts don't repeat
+    inputs:
+      mode:
+        description: "test = send all prices now, check = normal check"
+        type: choice
+        options: [test, check]
+        default: test
 
 concurrency:
   group: stock-alerts
