@@ -57,47 +57,47 @@
       "Microsoft": 0,
       "Micron": 0
     },
-    "date": "2026-12-29",
+    "date": "2026-12-30",
     "open_sent": true,
-    "close_sent": true,
+    "close_sent": false,
     "alerts": {
       "NVDA": {
-        "date": "2026-12-29",
+        "date": "2026-12-30",
         "up": 0,
         "down": 0,
         "above": false,
         "below": false
       },
       "INTC": {
-        "date": "2026-12-29",
+        "date": "2026-12-30",
         "up": 0,
         "down": 0,
         "above": false,
         "below": false
       },
       "Netflix": {
-        "date": "2026-12-29",
+        "date": "2026-12-30",
         "up": 0,
         "down": 0,
         "above": false,
         "below": false
       },
       "AMD": {
-        "date": "2026-12-29",
+        "date": "2026-12-30",
         "up": 0,
         "down": 0,
         "above": false,
         "below": false
       },
       "Microsoft": {
-        "date": "2026-12-29",
+        "date": "2026-12-30",
         "up": 0,
         "down": 0,
         "above": false,
         "below": false
       },
       "Micron": {
-        "date": "2026-12-29",
+        "date": "2026-12-30",
         "up": 0,
         "down": 0,
         "above": false,
