@@ -7,19 +7,19 @@
       "KIPREIT": 0,
       "UOADEV": 0
     },
-    "date": "2026-12-29",
+    "date": "2026-12-30",
     "open_sent": true,
-    "close_sent": true,
+    "close_sent": false,
     "alerts": {
       "Maybank": {
-        "date": "2026-12-29",
+        "date": "2026-12-30",
         "up": 0,
         "down": 0,
         "above": false,
         "below": false
       },
       "AXREIT": {
-        "date": "2026-12-29",
+        "date": "2026-12-30",
         "up": 0,
         "down": 0,
         "above": false,
@@ -33,14 +33,14 @@
         "below": false
       },
       "KIPREIT": {
-        "date": "2026-12-29",
+        "date": "2026-12-30",
         "up": 0,
         "down": 0,
         "above": false,
         "below": false
       },
       "UOADEV": {
-        "date": "2026-12-29",
+        "date": "2026-12-30",
         "up": 0,
         "down": 0,
         "above": false,
