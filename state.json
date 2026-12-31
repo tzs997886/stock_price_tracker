@@ -9,7 +9,7 @@
     },
     "date": "2026-12-31",
     "open_sent": true,
-    "close_sent": false,
+    "close_sent": true,
     "alerts": {
       "Maybank": {
         "date": "2026-12-31",
